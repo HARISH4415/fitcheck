@@ -1,0 +1,277 @@
+exercise_id,exercise_name,muscle_group,involvement,source_muscle_term,mapping_weight,mapping_note,muscle_detail
+EX001,Flat Barbell Bench Press,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Mid chest
+EX001,Flat Barbell Bench Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX001,Flat Barbell Bench Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX002,Incline Barbell Bench Press,Chest,Primary,Upper pectoralis major,1.0,Primary involvement as stated in the source PDF.,Upper chest
+EX002,Incline Barbell Bench Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX002,Incline Barbell Bench Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX003,Decline Barbell Bench Press,Chest,Primary,Pectoralis major (lower emphasis),1.0,Primary involvement as stated in the source PDF.,Lower chest
+EX003,Decline Barbell Bench Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX003,Decline Barbell Bench Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX004,Flat Dumbbell Press,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Mid chest
+EX004,Flat Dumbbell Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX004,Flat Dumbbell Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX005,Incline Dumbbell Press,Chest,Primary,Upper pectoralis major,1.0,Primary involvement as stated in the source PDF.,Upper chest
+EX005,Incline Dumbbell Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX005,Incline Dumbbell Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX006,Flat Dumbbell Fly,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Mid chest
+EX006,Flat Dumbbell Fly,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX007,Incline Dumbbell Fly,Chest,Primary,Upper pectoralis major,1.0,Primary involvement as stated in the source PDF.,Upper chest
+EX007,Incline Dumbbell Fly,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX008,Dumbbell Pullover,Back,Primary,Latissimus dorsi,1.0,Primary involvement as stated in the source PDF.,Lats
+EX008,Dumbbell Pullover,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Chest (General)
+EX008,Dumbbell Pullover,Back,Secondary,Serratus anterior,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Serratus anterior
+EX008,Dumbbell Pullover,Triceps,Secondary,Triceps long head,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Long head
+EX009,High-to-Low Cable Fly,Chest,Primary,Pectoralis major (lower emphasis),1.0,Primary involvement as stated in the source PDF.,Lower chest
+EX009,High-to-Low Cable Fly,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX010,Low-to-High Cable Fly,Chest,Primary,Upper pectoralis major,1.0,Primary involvement as stated in the source PDF.,Upper chest
+EX010,Low-to-High Cable Fly,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX011,Mid Cable Fly,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Mid chest
+EX011,Mid Cable Fly,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX012,Standing Cable Chest Press,Chest,Primary,Pectoralis major,1.0,Primary involvement as stated in the source PDF.,Mid chest
+EX012,Standing Cable Chest Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX012,Standing Cable Chest Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX012,Standing Cable Chest Press,Core,Secondary,Core stabilizers,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX013,Bent-Over Barbell Row,Back,Primary,Lats,1.0,Primary involvement as stated in the source PDF.,Lats
+EX013,Bent-Over Barbell Row,Back,Primary,Rhomboids,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX013,Bent-Over Barbell Row,Back,Primary,Middle trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX013,Bent-Over Barbell Row,Shoulders,Secondary,Rear deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rear delts
+EX013,Bent-Over Barbell Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX013,Bent-Over Barbell Row,Back,Secondary,Spinal erectors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lower back
+EX014,Pendlay Row,Back,Primary,Lats,1.0,Primary involvement as stated in the source PDF.,Lats
+EX014,Pendlay Row,Back,Primary,Rhomboids,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX014,Pendlay Row,Back,Primary,Middle trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX014,Pendlay Row,Shoulders,Secondary,Rear deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rear delts
+EX014,Pendlay Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX014,Pendlay Row,Back,Secondary,Spinal erectors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lower back
+EX015,Conventional Deadlift,Legs,Primary,Glutes,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX015,Conventional Deadlift,Legs,Primary,Hamstrings,1.0,Primary involvement as stated in the source PDF.,Hamstrings
+EX015,Conventional Deadlift,Back,Primary,Spinal erectors,1.0,Primary involvement as stated in the source PDF.,Lower back
+EX015,Conventional Deadlift,Back,Secondary,Trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX015,Conventional Deadlift,Back,Secondary,Lats (stabilization),0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lats
+EX015,Conventional Deadlift,Forearms,Secondary,Forearms,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearms
+EX016,Single-Arm Dumbbell Row,Back,Primary,Lats,1.0,Primary involvement as stated in the source PDF.,Lats
+EX016,Single-Arm Dumbbell Row,Back,Primary,Rhomboids,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX016,Single-Arm Dumbbell Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX016,Single-Arm Dumbbell Row,Shoulders,Secondary,Rear deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rear delts
+EX016,Single-Arm Dumbbell Row,Back,Secondary,Trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX017,Chest-Supported Dumbbell Row,Back,Primary,Rhomboids,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX017,Chest-Supported Dumbbell Row,Back,Primary,Middle trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX017,Chest-Supported Dumbbell Row,Back,Primary,Lats,1.0,Primary involvement as stated in the source PDF.,Lats
+EX017,Chest-Supported Dumbbell Row,Shoulders,Secondary,Rear deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rear delts
+EX017,Chest-Supported Dumbbell Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX018,Dumbbell Reverse Fly,Shoulders,Primary,Rear deltoids,1.0,Primary involvement as stated in the source PDF.,Rear delts
+EX018,Dumbbell Reverse Fly,Back,Primary,Middle trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX018,Dumbbell Reverse Fly,Back,Secondary,Rhomboids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX018,Dumbbell Reverse Fly,Shoulders,Secondary,Rotator cuff,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rotator cuff
+EX019,Dumbbell Shrugs,Back,Primary,Upper trapezius,1.0,Primary involvement as stated in the source PDF.,Traps
+EX019,Dumbbell Shrugs,Back,Secondary,Levator scapulae,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper traps/neck
+EX019,Dumbbell Shrugs,Forearms,Secondary,Forearms,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearms
+EX020,Lat Pulldown,Back,Primary,Latissimus dorsi,1.0,Primary involvement as stated in the source PDF.,Lats
+EX020,Lat Pulldown,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX020,Lat Pulldown,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX020,Lat Pulldown,Back,Secondary,Teres major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Teres major
+EX020,Lat Pulldown,Back,Secondary,Rhomboids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX021,Seated Cable Row,Back,Primary,Lats,1.0,Primary involvement as stated in the source PDF.,Lats
+EX021,Seated Cable Row,Back,Primary,Rhomboids,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX021,Seated Cable Row,Back,Primary,Middle trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX021,Seated Cable Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX021,Seated Cable Row,Shoulders,Secondary,Rear deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rear delts
+EX022,Straight-Arm Cable Pulldown,Back,Primary,Latissimus dorsi,1.0,Primary involvement as stated in the source PDF.,Lats
+EX022,Straight-Arm Cable Pulldown,Back,Secondary,Teres major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Teres major
+EX022,Straight-Arm Cable Pulldown,Triceps,Secondary,Triceps long head,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Long head
+EX023,Cable Face Pull,Shoulders,Primary,Rear deltoids,1.0,Primary involvement as stated in the source PDF.,Rear delts
+EX023,Cable Face Pull,Back,Primary,Middle/lower trapezius,1.0,Primary involvement as stated in the source PDF.,Upper back
+EX023,Cable Face Pull,Back,Secondary,Rhomboids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX023,Cable Face Pull,Shoulders,Secondary,Rotator cuff,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rotator cuff
+EX024,Single-Arm Cable Pulldown,Back,Primary,Latissimus dorsi,1.0,Primary involvement as stated in the source PDF.,Lats
+EX024,Single-Arm Cable Pulldown,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX024,Single-Arm Cable Pulldown,Back,Secondary,Teres major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Teres major
+EX025,Barbell Back Squat,Legs,Primary,Quadriceps,1.0,Primary involvement as stated in the source PDF.,Quads
+EX025,Barbell Back Squat,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX025,Barbell Back Squat,Legs,Secondary,Hamstrings,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hamstrings
+EX025,Barbell Back Squat,Legs,Secondary,Adductors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX025,Barbell Back Squat,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX026,Barbell Romanian Deadlift,Legs,Primary,Hamstrings,1.0,Primary involvement as stated in the source PDF.,Hamstrings
+EX026,Barbell Romanian Deadlift,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX026,Barbell Romanian Deadlift,Legs,Secondary,Adductor magnus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX026,Barbell Romanian Deadlift,Back,Secondary,Spinal erectors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lower back
+EX026,Barbell Romanian Deadlift,Forearms,Secondary,Forearms,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearms
+EX027,Barbell Front Squat,Legs,Primary,Quadriceps,1.0,Primary involvement as stated in the source PDF.,Quads
+EX027,Barbell Front Squat,Legs,Secondary,Gluteus maximus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Gluteus maximus
+EX027,Barbell Front Squat,Legs,Secondary,Adductors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX027,Barbell Front Squat,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX027,Barbell Front Squat,Back,Secondary,Upper back,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX028,Barbell Hip Thrust,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX028,Barbell Hip Thrust,Legs,Secondary,Hamstrings,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hamstrings
+EX028,Barbell Hip Thrust,Legs,Secondary,Adductor magnus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX029,Dumbbell Walking Lunges,Legs,Primary,Quadriceps,1.0,Primary involvement as stated in the source PDF.,Quads
+EX029,Dumbbell Walking Lunges,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX029,Dumbbell Walking Lunges,Legs,Secondary,Hamstrings,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hamstrings
+EX029,Dumbbell Walking Lunges,Legs,Secondary,Calves,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Calves
+EX029,Dumbbell Walking Lunges,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX030,Bulgarian Split Squat,Legs,Primary,Quadriceps,1.0,Primary involvement as stated in the source PDF.,Quads
+EX030,Bulgarian Split Squat,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX030,Bulgarian Split Squat,Legs,Secondary,Hamstrings,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hamstrings
+EX030,Bulgarian Split Squat,Legs,Secondary,Adductors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX030,Bulgarian Split Squat,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX031,Dumbbell Goblet Squat,Legs,Primary,Quadriceps,1.0,Primary involvement as stated in the source PDF.,Quads
+EX031,Dumbbell Goblet Squat,Legs,Primary,Gluteus maximus,1.0,Primary involvement as stated in the source PDF.,Gluteus maximus
+EX031,Dumbbell Goblet Squat,Legs,Secondary,Adductors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Adductors
+EX031,Dumbbell Goblet Squat,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX032,Dumbbell Standing Calf Raises,Legs,Primary,Gastrocnemius,1.0,Primary involvement as stated in the source PDF.,Calves
+EX032,Dumbbell Standing Calf Raises,Legs,Secondary,Soleus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Calves
+EX033,Barbell Overhead Shoulder Press,Shoulders,Primary,Anterior deltoids,1.0,Primary involvement as stated in the source PDF.,Front delts
+EX033,Barbell Overhead Shoulder Press,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX033,Barbell Overhead Shoulder Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX033,Barbell Overhead Shoulder Press,Back,Secondary,Upper trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX033,Barbell Overhead Shoulder Press,Core,Secondary,Core stabilizers,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX034,Barbell Upright Row,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX034,Barbell Upright Row,Back,Primary,Upper trapezius,1.0,Primary involvement as stated in the source PDF.,Traps
+EX034,Barbell Upright Row,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX034,Barbell Upright Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX035,Dumbbell Shoulder Press,Shoulders,Primary,Anterior deltoids,1.0,Primary involvement as stated in the source PDF.,Front delts
+EX035,Dumbbell Shoulder Press,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX035,Dumbbell Shoulder Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX035,Dumbbell Shoulder Press,Back,Secondary,Upper trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX036,Dumbbell Lateral Raise,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX036,Dumbbell Lateral Raise,Shoulders,Secondary,Supraspinatus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rotator cuff
+EX036,Dumbbell Lateral Raise,Back,Secondary,Upper trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX037,Dumbbell Front Raise,Shoulders,Primary,Anterior deltoids,1.0,Primary involvement as stated in the source PDF.,Front delts
+EX037,Dumbbell Front Raise,Chest,Secondary,Upper pectoralis major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper chest
+EX037,Dumbbell Front Raise,Shoulders,Secondary,Lateral deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Side delts
+EX038,Bent-Over Dumbbell Reverse Fly,Shoulders,Primary,Posterior deltoids,1.0,Primary involvement as stated in the source PDF.,Rear delts
+EX038,Bent-Over Dumbbell Reverse Fly,Back,Secondary,Rhomboids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX038,Bent-Over Dumbbell Reverse Fly,Back,Secondary,Middle trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX039,Arnold Press,Shoulders,Primary,Anterior deltoids,1.0,Primary involvement as stated in the source PDF.,Front delts
+EX039,Arnold Press,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX039,Arnold Press,Triceps,Secondary,Triceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",All heads
+EX039,Arnold Press,Back,Secondary,Upper trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX040,Single-Arm Cable Lateral Raise,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX040,Single-Arm Cable Lateral Raise,Shoulders,Secondary,Supraspinatus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Rotator cuff
+EX040,Single-Arm Cable Lateral Raise,Back,Secondary,Upper trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX041,Cable Front Raise,Shoulders,Primary,Anterior deltoids,1.0,Primary involvement as stated in the source PDF.,Front delts
+EX041,Cable Front Raise,Chest,Secondary,Upper pectoralis major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper chest
+EX041,Cable Front Raise,Shoulders,Secondary,Lateral deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Side delts
+EX042,Cable Rear Delt Fly,Shoulders,Primary,Posterior deltoids,1.0,Primary involvement as stated in the source PDF.,Rear delts
+EX042,Cable Rear Delt Fly,Back,Secondary,Rhomboids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX042,Cable Rear Delt Fly,Back,Secondary,Middle trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Upper back
+EX043,Cable Upright Row,Shoulders,Primary,Lateral deltoids,1.0,Primary involvement as stated in the source PDF.,Side delts
+EX043,Cable Upright Row,Back,Primary,Upper trapezius,1.0,Primary involvement as stated in the source PDF.,Traps
+EX043,Cable Upright Row,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX043,Cable Upright Row,Biceps,Secondary,Biceps,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX044,Standing Barbell Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX044,Standing Barbell Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX044,Standing Barbell Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX044,Standing Barbell Curl,Forearms,Secondary,Forearms,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearms
+EX045,Reverse Barbell Curl,Forearms,Primary,Brachioradialis,1.0,Primary involvement as stated in the source PDF.,Brachioradialis
+EX045,Reverse Barbell Curl,Biceps,Primary,Brachialis,1.0,Primary involvement as stated in the source PDF.,Brachialis
+EX045,Reverse Barbell Curl,Biceps,Secondary,Biceps brachii,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX045,Reverse Barbell Curl,Forearms,Secondary,Forearm extensors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearm extensors
+EX046,Alternating Dumbbell Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX046,Alternating Dumbbell Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX046,Alternating Dumbbell Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX047,Incline Dumbbell Curl,Biceps,Primary,Biceps brachii (long-head emphasis),1.0,Primary involvement as stated in the source PDF.,Long head
+EX047,Incline Dumbbell Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX047,Incline Dumbbell Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX048,Hammer Curl,Biceps,Primary,Brachialis,1.0,Primary involvement as stated in the source PDF.,Brachialis
+EX048,Hammer Curl,Forearms,Primary,Brachioradialis,1.0,Primary involvement as stated in the source PDF.,Brachioradialis
+EX048,Hammer Curl,Biceps,Secondary,Biceps brachii,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX049,Concentration Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX049,Concentration Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX049,Concentration Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX050,Dumbbell Preacher Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX050,Dumbbell Preacher Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX051,Cable Biceps Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX051,Cable Biceps Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX051,Cable Biceps Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX052,Cable Rope Hammer Curl,Biceps,Primary,Brachialis,1.0,Primary involvement as stated in the source PDF.,Brachialis
+EX052,Cable Rope Hammer Curl,Forearms,Primary,Brachioradialis,1.0,Primary involvement as stated in the source PDF.,Brachioradialis
+EX052,Cable Rope Hammer Curl,Biceps,Secondary,Biceps brachii,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Biceps (General)
+EX053,Single-Arm Cable Curl,Biceps,Primary,Biceps brachii,1.0,Primary involvement as stated in the source PDF.,Biceps (General)
+EX053,Single-Arm Cable Curl,Biceps,Secondary,Brachialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachialis
+EX053,Single-Arm Cable Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX054,Barbell Skull Crushers,Triceps,Primary,Triceps brachii (all three heads),1.0,Primary involvement as stated in the source PDF.,All heads
+EX054,Barbell Skull Crushers,Triceps,Secondary,Anconeus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Elbow stabilizers
+EX055,Close-Grip Bench Press,Triceps,Primary,Triceps brachii,1.0,Primary involvement as stated in the source PDF.,All heads
+EX055,Close-Grip Bench Press,Chest,Secondary,Pectoralis major,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Mid chest
+EX055,Close-Grip Bench Press,Shoulders,Secondary,Anterior deltoids,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Front delts
+EX056,Overhead Dumbbell Triceps Extension,Triceps,Primary,Triceps long head,1.0,Primary involvement as stated in the source PDF.,Long head
+EX056,Overhead Dumbbell Triceps Extension,Triceps,Secondary,Lateral and medial triceps heads,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lateral/medial heads
+EX056,Overhead Dumbbell Triceps Extension,Triceps,Secondary,Anconeus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Elbow stabilizers
+EX057,Dumbbell Triceps Kickback,Triceps,Primary,Triceps lateral and medial heads,1.0,Primary involvement as stated in the source PDF.,Lateral/medial heads
+EX057,Dumbbell Triceps Kickback,Triceps,Secondary,Triceps long head,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Long head
+EX058,Two-Hand Dumbbell Overhead Extension,Triceps,Primary,Triceps long head,1.0,Primary involvement as stated in the source PDF.,Long head
+EX058,Two-Hand Dumbbell Overhead Extension,Triceps,Secondary,Lateral and medial triceps heads,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lateral/medial heads
+EX059,Rope Triceps Pushdown,Triceps,Primary,Triceps lateral and medial heads,1.0,Primary involvement as stated in the source PDF.,Lateral/medial heads
+EX059,Rope Triceps Pushdown,Triceps,Secondary,Triceps long head,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Long head
+EX059,Rope Triceps Pushdown,Triceps,Secondary,Anconeus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Elbow stabilizers
+EX060,Straight-Bar Triceps Pushdown,Triceps,Primary,Triceps brachii (all three heads),1.0,Primary involvement as stated in the source PDF.,All heads
+EX060,Straight-Bar Triceps Pushdown,Triceps,Secondary,Anconeus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Elbow stabilizers
+EX061,Overhead Cable Triceps Extension,Triceps,Primary,Triceps long head,1.0,Primary involvement as stated in the source PDF.,Long head
+EX061,Overhead Cable Triceps Extension,Triceps,Secondary,Lateral and medial triceps heads,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Lateral/medial heads
+EX062,Reverse-Grip Cable Pushdown,Triceps,Primary,Triceps brachii,1.0,Primary involvement as stated in the source PDF.,All heads
+EX062,Reverse-Grip Cable Pushdown,Triceps,Secondary,Anconeus,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Elbow stabilizers
+EX062,Reverse-Grip Cable Pushdown,Forearms,Secondary,Forearm stabilizers,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Forearm stabilizers
+EX063,Cable Crunch,Core,Primary,Rectus abdominis,1.0,Primary involvement as stated in the source PDF.,Abs
+EX063,Cable Crunch,Core,Secondary,Obliques,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Obliques
+EX064,Reverse Crunch,Core,Primary,Rectus abdominis,1.0,Primary involvement as stated in the source PDF.,Abs
+EX064,Reverse Crunch,Legs,Secondary,Hip flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hip flexors
+EX065,Weighted Sit-Up,Core,Primary,Rectus abdominis,1.0,Primary involvement as stated in the source PDF.,Abs
+EX065,Weighted Sit-Up,Legs,Secondary,Hip flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hip flexors
+EX066,Lying Leg Raise,Core,Primary,Rectus abdominis,1.0,Primary involvement as stated in the source PDF.,Abs
+EX066,Lying Leg Raise,Legs,Secondary,Hip flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hip flexors
+EX067,Cable Woodchopper,Core,Primary,Internal and external obliques,1.0,Primary involvement as stated in the source PDF.,Obliques
+EX067,Cable Woodchopper,Core,Secondary,Rectus abdominis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Abs
+EX068,Dumbbell Russian Twist,Core,Primary,Obliques,1.0,Primary involvement as stated in the source PDF.,Obliques
+EX068,Dumbbell Russian Twist,Core,Secondary,Rectus abdominis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Abs
+EX069,Side Plank,Core,Primary,Obliques,1.0,Primary involvement as stated in the source PDF.,Obliques
+EX069,Side Plank,Core,Secondary,Transverse abdominis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Deep core
+EX069,Side Plank,Legs,Secondary,Gluteus medius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Gluteus medius
+EX070,Forearm Plank,Core,Primary,Transverse abdominis,1.0,Primary involvement as stated in the source PDF.,Deep core
+EX070,Forearm Plank,Core,Secondary,Rectus abdominis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Abs
+EX070,Forearm Plank,Core,Secondary,Obliques,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Obliques
+EX071,Dead Bug,Core,Primary,Transverse abdominis,1.0,Primary involvement as stated in the source PDF.,Deep core
+EX071,Dead Bug,Core,Secondary,Rectus abdominis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Abs
+EX071,Dead Bug,Legs,Secondary,Hip flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Hip flexors
+EX072,Seated Dumbbell Wrist Curl,Forearms,Primary,Wrist flexors,1.0,Primary involvement as stated in the source PDF.,Wrist flexors
+EX072,Seated Dumbbell Wrist Curl,Forearms,Secondary,Finger flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Grip/finger flexors
+EX073,Reverse Wrist Curl,Forearms,Primary,Wrist extensors,1.0,Primary involvement as stated in the source PDF.,Wrist extensors
+EX073,Reverse Wrist Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX074,Behind-the-Back Barbell Wrist Curl,Forearms,Primary,Wrist flexors,1.0,Primary involvement as stated in the source PDF.,Wrist flexors
+EX074,Behind-the-Back Barbell Wrist Curl,Forearms,Secondary,Finger flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Grip/finger flexors
+EX075,Dumbbell Pronation and Supination,Forearms,Primary,Forearm pronators and supinators,1.0,Primary involvement as stated in the source PDF.,Forearm pronators/supinators
+EX075,Dumbbell Pronation and Supination,Forearms,Secondary,Wrist stabilizers,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Wrist stabilizers
+EX076,Farmer's Carry,Forearms,Primary,Grip muscles,1.0,Primary involvement as stated in the source PDF.,Grip
+EX076,Farmer's Carry,Forearms,Primary,Finger flexors,1.0,Primary involvement as stated in the source PDF.,Grip/finger flexors
+EX076,Farmer's Carry,Forearms,Secondary,Wrist stabilizers,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Wrist stabilizers
+EX076,Farmer's Carry,Back,Secondary,Trapezius,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Traps
+EX076,Farmer's Carry,Core,Secondary,Core,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Core
+EX077,Cable Wrist Curl,Forearms,Primary,Wrist flexors,1.0,Primary involvement as stated in the source PDF.,Wrist flexors
+EX077,Cable Wrist Curl,Forearms,Secondary,Finger flexors,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Grip/finger flexors
+EX078,Cable Reverse Wrist Curl,Forearms,Primary,Wrist extensors,1.0,Primary involvement as stated in the source PDF.,Wrist extensors
+EX078,Cable Reverse Wrist Curl,Forearms,Secondary,Brachioradialis,0.5,"Secondary involvement as stated in the source PDF; weight is an initial modeling assumption, not a physiological measurement.",Brachioradialis
+EX079,Treadmill Walking,Cardio/Conditioning,Primary/focus,Low-impact cardiovascular fitness,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Low-impact cardiovascular fitness
+EX080,Incline Treadmill Walking,Cardio/Conditioning,Primary/focus,Cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardio
+EX080,Incline Treadmill Walking,Legs,Primary/focus,Glutes,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Gluteus maximus
+EX080,Incline Treadmill Walking,Legs,Primary/focus,Calves,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Calves
+EX081,Treadmill Jogging,Cardio/Conditioning,Primary/focus,Cardiovascular endurance,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardiovascular endurance
+EX082,Stationary Cycling,Cardio/Conditioning,Primary/focus,Cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardio
+EX082,Stationary Cycling,Legs,Primary/focus,Lower-body endurance,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Lower-body endurance
+EX083,Elliptical Trainer,Cardio/Conditioning,Primary/focus,Low-impact full-body cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Low-impact full-body cardio
+EX084,Jumping Jacks,Cardio/Conditioning,Primary/focus,Cardiovascular conditioning,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardiovascular conditioning
+EX085,High Knees,Cardio/Conditioning,Primary/focus,Cardiovascular conditioning,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardiovascular conditioning
+EX086,Mountain Climbers,Cardio/Conditioning,Primary/focus,Cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardio
+EX086,Mountain Climbers,Core,Primary/focus,Core,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Core
+EX086,Mountain Climbers,Shoulders,Primary/focus,Shoulder endurance,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Shoulder endurance
+EX087,Skipping Rope,Cardio/Conditioning,Primary/focus,Cardiovascular fitness,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardiovascular fitness
+EX087,Skipping Rope,Cardio/Conditioning,Primary/focus,Coordination,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Coordination
+EX088,Burpees,Cardio/Conditioning,Primary/focus,Full-body conditioning,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Full-body conditioning
+EX089,Brisk Outdoor Walking,Cardio/Conditioning,Primary/focus,Low-impact cardiovascular fitness,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Low-impact cardiovascular fitness
+EX090,Outdoor Jogging,Cardio/Conditioning,Primary/focus,Cardiovascular endurance,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardiovascular endurance
+EX091,Outdoor Cycling,Cardio/Conditioning,Primary/focus,Cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardio
+EX091,Outdoor Cycling,Legs,Primary/focus,Lower-body endurance,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Lower-body endurance
+EX092,Swimming,Cardio/Conditioning,Primary/focus,Low-impact full-body cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Low-impact full-body cardio
+EX093,Stair Climbing,Cardio/Conditioning,Primary/focus,Cardio,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Cardio
+EX093,Stair Climbing,Legs,Primary/focus,Legs,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Legs
+EX093,Stair Climbing,Legs,Primary/focus,Glutes,1.0,Cardio focus from source; not equivalent to a resistance-training set.,Gluteus maximus
