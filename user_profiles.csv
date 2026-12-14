@@ -1,0 +1,31 @@
+user_id,experience_level,preferred_training_days_per_week,preferred_split,goal,session_duration_target_min
+U001,Intermediate,5,Upper/Lower,Muscle hypertrophy,45
+U002,Intermediate,5,Upper/Lower,Muscle hypertrophy,60
+U003,Beginner,3,Full Body,General fitness,75
+U004,Advanced,6,Body Part Split,General fitness,60
+U005,Beginner,4,Upper/Lower,Muscle hypertrophy,75
+U006,Advanced,6,Upper/Lower,Muscle hypertrophy,90
+U007,Beginner,4,Full Body,Muscle hypertrophy,60
+U008,Intermediate,4,Push/Pull/Legs,General fitness,90
+U009,Intermediate,4,Push/Pull/Legs,Muscle hypertrophy,75
+U010,Intermediate,4,Upper/Lower,General fitness,90
+U011,Beginner,3,Full Body,Muscle hypertrophy,75
+U012,Intermediate,4,Upper/Lower,Strength,90
+U013,Intermediate,4,Upper/Lower,Muscle hypertrophy,75
+U014,Intermediate,5,Upper/Lower,Muscle hypertrophy,90
+U015,Beginner,3,Full Body,Strength,90
+U016,Intermediate,5,Full Body,General fitness,45
+U017,Intermediate,5,Upper/Lower,General fitness,90
+U018,Beginner,3,Full Body,Strength,75
+U019,Advanced,6,Push/Pull/Legs,Strength,45
+U020,Intermediate,4,Push/Pull/Legs,General fitness,60
+U021,Beginner,3,Full Body,Strength,60
+U022,Beginner,4,Upper/Lower,Muscle hypertrophy,60
+U023,Intermediate,5,Full Body,General fitness,45
+U024,Beginner,3,Full Body,Strength,60
+U025,Beginner,3,Full Body,General fitness,45
+U026,Intermediate,5,Full Body,Muscle hypertrophy,90
+U027,Beginner,4,Full Body,Muscle hypertrophy,90
+U028,Intermediate,5,Full Body,Strength,45
+U029,Beginner,4,Full Body,Muscle hypertrophy,90
+U030,Beginner,3,Full Body,Muscle hypertrophy,90

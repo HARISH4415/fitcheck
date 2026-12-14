@@ -1,0 +1,241 @@
+user_id,as_of_date,goal,muscle_group,priority_score,priority_status,readiness_score,effective_sets_last_7d,weekly_set_target_assumption,sessions_last_7d,sessions_last_14d,days_since_last_trained,volume_need_score,frequency_need_score,neglect_score,data_type
+U001,2026-12-13,Muscle hypertrophy,Triceps,49.7,Moderate priority,82.5,4.0,10.0,2,3,1.0,60.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Forearms,35.2,Low priority,71.0,7.5,10.0,3,5,1.0,25.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Chest,32.4,Train cautiously,67.2,8.0,10.0,2,4,1.0,20.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Core,28.7,Train cautiously,65.6,12.5,10.0,2,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Biceps,22.5,Train cautiously,56.0,20.0,10.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,35.3,32.5,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,32.7,19.5,10.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U001,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,34.6,25.5,10.0,2,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Forearms,54.4,Moderate priority,88.6,6.0,10.0,2,3,4.0,40.0,0.0,57.1,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Biceps,35.7,Low priority,76.7,8.0,10.0,2,4,1.0,20.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Core,25.2,Train cautiously,63.7,21.0,10.0,4,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Chest,0.0,Recovery required,49.6,13.0,10.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,29.6,34.5,10.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,28.1,39.0,10.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Triceps,0.0,Recovery required,39.4,22.0,10.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U002,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,40.9,18.0,10.0,2,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Biceps,81.9,High priority,99.4,1.0,6.0,1,2,6.0,83.3,33.3,85.7,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Triceps,75.6,High priority,97.6,1.0,6.0,1,3,4.0,83.3,33.3,57.1,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Forearms,75.4,High priority,97.2,1.0,6.0,1,2,4.0,83.3,33.3,57.1,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Chest,38.9,Low priority,80.4,5.0,6.0,3,5,2.0,16.7,0.0,28.6,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Core,33.2,Low priority,78.5,7.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Shoulders,27.9,Train cautiously,63.3,15.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Back,25.7,Train cautiously,57.2,16.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U003,2026-12-13,General fitness,Legs,0.0,Recovery required,34.7,30.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Forearms,70.0,High priority,94.8,2.5,6.0,1,3,5.0,58.3,33.3,71.4,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Triceps,54.9,Moderate priority,93.5,9.5,6.0,1,3,6.0,0.0,33.3,85.7,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Biceps,33.2,Low priority,78.4,13.0,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Chest,30.8,Low priority,71.8,12.5,6.0,2,3,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Core,30.0,Train cautiously,69.5,15.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Back,29.0,Train cautiously,66.4,11.0,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Legs,24.5,Train cautiously,53.8,9.5,6.0,2,3,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U004,2026-12-13,General fitness,Shoulders,0.0,Recovery required,44.3,17.0,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Forearms,86.4,High priority,99.2,1.0,10.0,1,2,6.0,90.0,50.0,85.7,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Biceps,79.8,High priority,97.7,3.0,10.0,1,3,6.0,70.0,50.0,85.7,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Chest,71.6,High priority,90.2,2.0,10.0,1,2,3.0,80.0,50.0,42.9,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Back,54.9,Moderate priority,81.0,4.0,10.0,2,4,3.0,60.0,0.0,42.9,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Triceps,44.8,Low priority,86.5,8.0,10.0,2,3,3.0,20.0,0.0,42.9,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Shoulders,32.9,Train cautiously,69.5,11.0,10.0,2,4,3.0,0.0,0.0,42.9,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Core,30.5,Low priority,70.5,9.0,10.0,4,6,1.0,10.0,0.0,14.3,SYNTHETIC_INPUT
+U005,2026-12-13,Muscle hypertrophy,Legs,27.1,Train cautiously,52.1,8.0,10.0,2,4,1.0,20.0,0.0,14.3,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Triceps,55.0,Moderate priority,81.5,7.5,10.0,1,3,4.0,25.0,50.0,57.1,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Shoulders,40.1,Low priority,72.5,7.0,10.0,2,4,2.0,30.0,0.0,28.6,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Forearms,37.6,Low priority,82.6,9.0,10.0,3,5,2.0,10.0,0.0,28.6,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Chest,33.5,Train cautiously,62.2,8.0,10.0,2,3,2.0,20.0,0.0,28.6,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Biceps,29.5,Train cautiously,68.1,17.5,10.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,39.3,28.0,10.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,13.7,57.5,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U006,2026-12-13,Muscle hypertrophy,Core,0.0,Recovery required,41.3,27.0,10.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Forearms,100.0,High priority,100.0,0.0,10.0,0,0,19.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Triceps,66.0,Moderate priority,95.4,2.0,10.0,2,4,3.0,80.0,0.0,42.9,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Biceps,48.9,Moderate priority,80.0,4.0,10.0,2,3,1.0,60.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Chest,28.2,Train cautiously,63.8,9.0,10.0,4,5,1.0,10.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Core,25.5,Train cautiously,64.6,10.0,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Shoulders,24.3,Train cautiously,61.4,17.0,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Back,21.3,Train cautiously,52.6,15.0,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U007,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,40.5,17.0,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Triceps,41.2,Low priority,79.0,6.0,6.0,1,3,3.0,0.0,33.3,42.9,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Chest,38.9,Low priority,72.4,6.0,6.0,1,3,3.0,0.0,33.3,42.9,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Shoulders,24.2,Train cautiously,61.1,9.0,6.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Core,24.0,Train cautiously,60.4,16.0,6.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Back,0.0,Recovery required,37.7,27.0,6.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Biceps,0.0,Recovery required,47.2,9.0,6.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Legs,0.0,Recovery required,43.7,26.5,6.0,4,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U008,2026-12-13,General fitness,Forearms,0.0,Recovery required,45.9,15.5,6.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Chest,62.1,Moderate priority,80.1,4.0,10.0,1,2,3.0,60.0,50.0,42.9,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Triceps,47.6,Moderate priority,73.0,8.0,10.0,1,3,3.0,20.0,50.0,42.9,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Shoulders,28.3,Train cautiously,56.5,13.5,10.0,2,4,3.0,0.0,0.0,42.9,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Biceps,23.8,Train cautiously,59.8,13.5,10.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Core,23.8,Train cautiously,59.7,13.5,10.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,46.9,25.5,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,45.2,17.5,10.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U009,2026-12-13,Muscle hypertrophy,Forearms,0.0,Recovery required,42.5,25.0,10.0,3,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Forearms,100.0,High priority,99.9,0.0,6.0,0,1,12.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Biceps,73.3,High priority,97.1,2.0,6.0,1,2,5.0,66.7,33.3,71.4,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Triceps,50.7,Moderate priority,89.8,8.0,6.0,1,2,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Chest,50.4,Moderate priority,89.0,6.0,6.0,1,2,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Shoulders,45.5,Moderate priority,74.8,14.0,6.0,1,2,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Core,25.3,Train cautiously,64.0,6.5,6.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Back,21.3,Train cautiously,52.6,24.0,6.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U010,2026-12-13,General fitness,Legs,0.0,Recovery required,42.5,7.5,6.0,1,3,1.0,0.0,33.3,14.3,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Forearms,100.0,High priority,100.0,0.0,10.0,0,0,32.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Core,73.3,High priority,94.4,1.0,10.0,1,2,2.0,90.0,50.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Biceps,73.0,High priority,93.8,1.0,10.0,1,3,2.0,90.0,50.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Triceps,52.9,Moderate priority,83.4,4.0,10.0,2,4,2.0,60.0,0.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Shoulders,42.9,Low priority,80.6,7.0,10.0,2,4,2.0,30.0,0.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Chest,37.3,Low priority,73.2,8.0,10.0,2,3,2.0,20.0,0.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Back,30.7,Train cautiously,62.7,9.0,10.0,2,4,2.0,10.0,0.0,28.6,SYNTHETIC_INPUT
+U011,2026-12-13,Muscle hypertrophy,Legs,24.7,Train cautiously,54.2,10.0,10.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Core,60.3,Moderate priority,95.8,6.0,8.0,1,3,5.0,25.0,33.3,71.4,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Legs,38.7,Train cautiously,55.5,15.0,8.0,1,3,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Triceps,31.4,Train cautiously,60.0,6.0,8.0,2,3,1.0,25.0,0.0,14.3,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Chest,29.3,Train cautiously,64.7,7.0,8.0,2,3,1.0,12.5,0.0,14.3,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Forearms,22.6,Train cautiously,56.5,10.5,8.0,3,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Back,0.0,Recovery required,29.2,25.5,8.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Shoulders,0.0,Recovery required,37.1,23.0,8.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U012,2026-12-13,Strength,Biceps,0.0,Recovery required,47.2,13.5,8.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Forearms,44.0,Low priority,83.3,6.0,10.0,2,4,1.0,40.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Biceps,43.7,Low priority,82.3,6.0,10.0,2,3,1.0,40.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Core,37.9,Low priority,83.8,12.0,10.0,2,5,3.0,0.0,0.0,42.9,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Chest,32.9,Train cautiously,60.0,7.0,10.0,2,4,1.0,30.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Triceps,29.3,Low priority,71.2,9.5,10.0,2,4,1.0,5.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,30.4,25.5,10.0,2,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,39.5,24.5,10.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U013,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,34.6,27.5,10.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Forearms,57.5,Moderate priority,88.1,3.0,10.0,2,5,2.0,70.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Core,44.7,Low priority,90.7,9.5,10.0,2,5,4.0,5.0,0.0,57.1,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Chest,36.2,Train cautiously,69.9,8.0,10.0,2,4,2.0,20.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Shoulders,30.4,Low priority,70.6,11.5,10.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Triceps,28.5,Train cautiously,65.2,12.5,10.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Biceps,27.2,Train cautiously,61.4,13.5,10.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Back,23.8,Train cautiously,51.6,16.5,10.0,2,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U014,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,48.1,19.0,10.0,2,4,4.0,0.0,0.0,57.1,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Forearms,100.0,High priority,100.0,0.0,8.0,0,0,18.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Biceps,68.0,Moderate priority,97.4,2.0,8.0,2,4,4.0,75.0,0.0,57.1,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Triceps,60.4,Moderate priority,92.0,2.0,8.0,2,4,2.0,75.0,0.0,28.6,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Core,47.4,Moderate priority,87.0,5.0,8.0,2,5,2.0,37.5,0.0,28.6,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Chest,40.3,Low priority,77.4,6.0,8.0,2,4,2.0,25.0,0.0,28.6,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Shoulders,38.1,Low priority,81.8,7.0,8.0,3,6,2.0,12.5,0.0,28.6,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Back,36.9,Low priority,72.9,11.0,8.0,2,5,4.0,0.0,0.0,57.1,SYNTHETIC_INPUT
+U015,2026-12-13,Strength,Legs,0.0,Recovery required,46.0,22.0,8.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Core,65.4,Moderate priority,92.1,1.5,6.0,1,5,2.0,75.0,33.3,28.6,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Triceps,31.8,Low priority,74.6,7.5,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Biceps,29.1,Low priority,74.9,6.0,6.0,3,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Chest,28.6,Train cautiously,65.3,11.0,6.0,2,7,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Forearms,26.7,Train cautiously,68.2,7.0,6.0,3,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Shoulders,22.0,Train cautiously,54.8,17.0,6.0,4,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Back,0.0,Recovery required,16.5,61.0,6.0,4,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U016,2026-12-13,General fitness,Legs,0.0,Recovery required,18.5,46.5,6.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Chest,50.1,Moderate priority,88.1,6.0,6.0,1,2,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Core,35.0,Low priority,83.8,14.0,6.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Forearms,34.1,Low priority,81.2,6.5,6.0,2,3,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Biceps,30.5,Low priority,70.9,12.0,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Triceps,28.6,Train cautiously,65.3,9.5,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Shoulders,24.6,Train cautiously,53.9,15.5,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Back,0.0,Recovery required,41.0,37.0,6.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U017,2026-12-13,General fitness,Legs,0.0,Recovery required,38.0,35.5,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Triceps,100.0,High priority,99.9,0.0,8.0,0,2,9.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Forearms,60.8,Moderate priority,93.1,2.0,8.0,2,3,2.0,75.0,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Biceps,59.3,Moderate priority,93.9,4.0,8.0,2,5,4.0,50.0,0.0,57.1,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Core,53.6,Moderate priority,93.9,4.0,8.0,3,4,2.0,50.0,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Chest,43.9,Low priority,77.1,5.0,8.0,3,5,2.0,37.5,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Shoulders,32.1,Low priority,75.4,9.0,8.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Back,27.0,Train cautiously,60.7,19.0,8.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U018,2026-12-13,Strength,Legs,0.0,Recovery required,38.4,31.0,8.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Triceps,29.1,Train cautiously,66.8,13.5,8.0,2,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Core,26.9,Train cautiously,68.6,14.0,8.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Chest,0.0,Recovery required,47.0,19.5,8.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Back,0.0,Recovery required,37.7,17.5,8.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Shoulders,0.0,Recovery required,32.5,25.5,8.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Biceps,0.0,Recovery required,47.9,17.0,8.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Legs,0.0,Recovery required,37.8,32.0,8.0,3,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U019,2026-12-13,Strength,Forearms,0.0,Recovery required,36.9,22.0,8.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Chest,66.6,Moderate priority,92.3,3.0,6.0,1,2,5.0,50.0,33.3,71.4,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Triceps,51.2,Moderate priority,91.1,7.5,6.0,1,2,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Shoulders,48.4,Moderate priority,83.3,7.5,6.0,1,4,5.0,0.0,33.3,71.4,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Biceps,39.4,Low priority,73.9,7.5,6.0,1,3,3.0,0.0,33.3,42.9,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Core,26.7,Train cautiously,68.2,12.5,6.0,2,3,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Forearms,26.1,Train cautiously,66.3,8.0,6.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Back,23.3,Train cautiously,58.4,9.5,6.0,3,5,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U020,2026-12-13,General fitness,Legs,0.0,Recovery required,34.7,21.5,6.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Forearms,79.2,High priority,98.8,2.0,8.0,1,1,6.0,75.0,33.3,85.7,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Core,77.3,High priority,98.8,1.0,8.0,1,2,4.0,87.5,33.3,57.1,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Biceps,56.7,Moderate priority,92.1,3.0,8.0,3,5,2.0,62.5,0.0,28.6,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Triceps,54.8,Moderate priority,86.7,3.0,8.0,2,4,2.0,62.5,0.0,28.6,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Chest,37.6,Train cautiously,69.6,6.0,8.0,2,5,2.0,25.0,0.0,28.6,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Shoulders,30.9,Low priority,72.0,8.0,8.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Legs,24.7,Train cautiously,54.3,17.0,8.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U021,2026-12-13,Strength,Back,23.3,Train cautiously,50.3,23.0,8.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Chest,51.5,Train cautiously,66.2,4.0,10.0,1,3,1.0,60.0,50.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Forearms,46.7,Moderate priority,73.9,4.0,10.0,2,4,1.0,60.0,0.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Core,45.0,Moderate priority,86.0,6.0,10.0,3,6,1.0,40.0,0.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Biceps,44.2,Low priority,75.2,5.0,10.0,2,4,1.0,50.0,0.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Triceps,30.7,Train cautiously,62.4,8.0,10.0,2,4,1.0,20.0,0.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Legs,30.1,Train cautiously,61.6,12.0,10.0,2,4,3.0,0.0,0.0,42.9,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Back,22.4,Train cautiously,55.8,10.0,10.0,3,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U022,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,45.7,12.0,10.0,2,4,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Biceps,49.4,Moderate priority,89.0,3.5,6.0,2,7,2.0,41.7,0.0,28.6,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Triceps,34.8,Low priority,83.2,7.5,6.0,4,7,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Forearms,33.9,Low priority,81.6,5.5,6.0,3,6,1.0,8.3,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Core,28.4,Low priority,73.0,13.5,6.0,5,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Chest,23.0,Train cautiously,57.6,13.5,6.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Back,0.0,Recovery required,21.8,56.0,6.0,5,10,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Shoulders,0.0,Recovery required,27.5,37.5,6.0,5,10,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U023,2026-12-13,General fitness,Legs,0.0,Recovery required,16.6,62.0,6.0,5,10,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Core,100.0,High priority,99.9,0.0,8.0,0,1,9.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Forearms,69.7,Moderate priority,93.4,1.0,8.0,1,2,2.0,87.5,33.3,28.6,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Triceps,69.1,Moderate priority,91.9,1.0,8.0,1,3,2.0,87.5,33.3,28.6,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Biceps,68.3,Moderate priority,94.5,3.0,8.0,1,2,4.0,62.5,33.3,57.1,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Chest,61.8,Moderate priority,81.7,2.0,8.0,1,3,2.0,75.0,33.3,28.6,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Shoulders,27.2,Train cautiously,61.3,10.0,8.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Back,25.0,Train cautiously,55.2,13.0,8.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U024,2026-12-13,Strength,Legs,24.5,Train cautiously,53.6,9.0,8.0,2,4,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Biceps,75.7,High priority,98.0,1.0,6.0,1,4,4.0,83.3,33.3,57.1,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Forearms,68.3,Moderate priority,93.1,1.0,6.0,1,2,2.0,83.3,33.3,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Triceps,53.0,Moderate priority,92.2,3.0,6.0,2,4,2.0,50.0,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Chest,38.5,Low priority,79.5,5.0,6.0,3,5,2.0,16.7,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Core,36.9,Low priority,89.1,6.0,6.0,3,5,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Shoulders,28.8,Train cautiously,66.1,15.0,6.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Back,0.0,Recovery required,44.4,22.0,6.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U025,2026-12-13,General fitness,Legs,0.0,Recovery required,37.9,21.0,6.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Forearms,100.0,High priority,100.0,0.0,10.0,0,1,12.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Triceps,39.0,Low priority,77.6,7.0,10.0,3,6,1.0,30.0,0.0,14.3,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Chest,29.0,Train cautiously,66.5,15.0,10.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Biceps,28.6,Train cautiously,65.1,9.0,10.0,4,7,1.0,10.0,0.0,14.3,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Core,22.0,Train cautiously,54.8,13.0,10.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,18.4,54.5,10.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,37.2,26.5,10.0,5,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U026,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,16.0,65.0,10.0,5,9,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Forearms,100.0,High priority,99.9,0.0,10.0,0,2,10.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Biceps,57.3,Moderate priority,87.0,2.0,10.0,2,5,1.0,80.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Triceps,43.5,Low priority,81.9,6.0,10.0,4,6,1.0,40.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Chest,34.3,Low priority,72.8,8.0,10.0,3,6,1.0,20.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Core,31.9,Low priority,83.1,12.0,10.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Shoulders,24.7,Train cautiously,62.3,16.0,10.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,38.9,25.0,10.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U027,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,38.6,21.0,10.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Triceps,62.2,Moderate priority,85.6,1.5,8.0,1,5,1.0,81.2,33.3,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Forearms,57.3,Moderate priority,84.9,3.5,8.0,1,4,2.0,56.2,33.3,28.6,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Biceps,28.8,Low priority,74.2,9.0,8.0,4,6,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Core,23.3,Train cautiously,58.3,10.0,8.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Chest,21.6,Train cautiously,53.6,12.0,8.0,4,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Back,0.0,Recovery required,19.0,66.0,8.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Shoulders,0.0,Recovery required,33.7,34.5,8.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U028,2026-12-13,Strength,Legs,0.0,Recovery required,20.1,55.5,8.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Biceps,83.1,High priority,98.0,1.0,10.0,1,5,5.0,90.0,50.0,71.4,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Forearms,63.4,Moderate priority,82.9,2.0,10.0,1,2,1.0,80.0,50.0,14.3,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Triceps,50.5,Moderate priority,84.6,4.0,10.0,4,7,1.0,60.0,0.0,14.3,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Chest,47.9,Moderate priority,78.2,6.0,10.0,2,5,3.0,40.0,0.0,42.9,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Core,47.6,Moderate priority,85.7,7.0,10.0,3,7,3.0,30.0,0.0,42.9,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Back,0.0,Recovery required,39.7,22.0,10.0,3,7,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Shoulders,0.0,Recovery required,45.6,16.0,10.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U029,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,28.0,35.0,10.0,4,8,1.0,0.0,0.0,14.3,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Forearms,100.0,High priority,99.9,0.0,10.0,0,1,11.0,100.0,100.0,100.0,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Triceps,61.5,Moderate priority,90.9,2.0,10.0,2,3,2.0,80.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Biceps,58.5,Moderate priority,90.8,3.0,10.0,2,3,2.0,70.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Chest,52.6,Moderate priority,82.5,4.0,10.0,2,4,2.0,60.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Core,50.3,Moderate priority,84.5,5.0,10.0,3,5,2.0,50.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Shoulders,31.7,Low priority,74.2,10.0,10.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Back,23.9,Train cautiously,52.1,19.0,10.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
+U030,2026-12-13,Muscle hypertrophy,Legs,0.0,Recovery required,36.4,21.0,10.0,3,6,2.0,0.0,0.0,28.6,SYNTHETIC_INPUT
