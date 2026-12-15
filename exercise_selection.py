@@ -25,6 +25,11 @@ import numpy as np
 import pandas as pd
 
 from muscle_recovery import calculate_readiness
+from session_history import (
+    extract_subdivision_recommendation_history,
+    load_user_recommendation_sessions,
+    save_recommendation_session,
+)
 
 MUSCLES = [
     "Chest",
@@ -62,6 +67,9 @@ class SelectionConfig:
     prev_exercise_penalty: float = 10.0
     small_pool_decay_bonus: float = 60.0  # extra decay when subdivision has <= 2 exercises
     base_slot_decay: float = 35.0
+    rec_prev_slot_penalty: float = 35.0
+    rec_older_slot_penalty: float = 10.0
+    rec_history_window: int = 3
 
     # Stage B: Exercise scoring weights (must sum to 1.0).
     weight_subdivision_fit: float = 0.50
@@ -497,6 +505,7 @@ def _allocate_subdivision_slots(
     available_catalog: pd.DataFrame,
     sub_history: Dict[Tuple[str, str], Dict[str, Any]],
     cfg: SelectionConfig,
+    rec_sub_history: Optional[Dict[str, Dict[str, int]]] = None,
 ) -> Tuple[List[str], Dict[str, Dict[str, Any]], List[Dict[str, Any]], List[str]]:
     """Stage A: Distribute requested_count slots using exact bipartite matching feasibility."""
     warnings: List[str] = []
@@ -543,10 +552,16 @@ def _allocate_subdivision_slots(
             + cfg.weight_14d_volume * st["prior_8_to_14d_excl_prev"]
         )
         neglect_bonus = min(15.0, st["days_since"])
+        rec_st = (rec_sub_history or {}).get(det, {"prev_rec_slots": 0, "older_rec_slots": 0})
+        rec_penalty = (
+            cfg.rec_prev_slot_penalty * rec_st["prev_rec_slots"]
+            + cfg.rec_older_slot_penalty * rec_st["older_rec_slots"]
+        )
         need_score = (
             100.0
             - 14.0 * weighted_load
             - cfg.prev_exercise_penalty * st["prev_exercises"]
+            - rec_penalty
             + neglect_bonus
         )
         if det in GENERIC_SUBDIVISIONS and regional_subs:
@@ -745,9 +760,17 @@ def select_workout(
     allocation_traces: Dict[str, List[Dict[str, Any]]] = {}
     subdivision_history_summary: Dict[str, Dict[str, Dict[str, Any]]] = {}
 
+    rec_sessions, rec_hist_warns = load_user_recommendation_sessions(
+        root, user_id, as_of_date=as_of.date().isoformat()
+    )
+    warnings.extend(rec_hist_warns)
+
     for mg, req_cnt in muscle_requests.items():
+        rec_sub_hist = extract_subdivision_recommendation_history(
+            rec_sessions, mg, recent_window=cfg.rec_history_window
+        )
         slots, det_table, trace, alloc_warns = _allocate_subdivision_slots(
-            mg, req_cnt, available_catalog, sub_history, cfg
+            mg, req_cnt, available_catalog, sub_history, cfg, rec_sub_history=rec_sub_hist
         )
         warnings.extend(alloc_warns)
         subdivision_history_summary[mg] = det_table
@@ -1101,32 +1124,7 @@ def _to_json_safe(obj: Any) -> Any:
     )
 
 
-def recommend_workout(
-    user_id: str,
-    selected_muscles: Union[Dict[str, int], Sequence[str], str],
-    as_of_date: Optional[str] = None,
-    data_dir: Optional[Union[str, Path]] = None,
-    available_equipment: Optional[Sequence[str]] = None,
-    config: Optional[SelectionConfig] = None,
-) -> Dict[str, Any]:
-    """
-    Application-facing single-user recommendation interface.
-
-    Receives an authenticated `user_id` and `selected_muscles`, loads only that
-    user's profile/history/recovery data, never prompts on stdin/stdout, and returns
-    a strictly JSON-serializable Python dictionary suitable for application integration.
-    """
-    resolved_date = as_of_date or pd.Timestamp.today().date().isoformat()
-    resolved_dir = Path(data_dir) if data_dir is not None else Path(__file__).resolve().parent
-
-    raw = select_workout(
-        user_id=user_id,
-        as_of_date=resolved_date,
-        selected_muscles=selected_muscles,
-        data_dir=resolved_dir,
-        available_equipment=available_equipment,
-        config=config,
-    )
+def _build_json_payload(raw: Dict[str, Any]) -> Dict[str, Any]:
     meta = raw["metadata"]
     df = raw["recommendations_df"]
     rec_exercises = df.to_dict("records") if not df.empty else []
@@ -1171,6 +1169,45 @@ def recommend_workout(
         "summary_report_text": _format_normal_report(raw),
     }
     return _to_json_safe(payload)
+
+
+def recommend_workout(
+    user_id: str,
+    selected_muscles: Union[Dict[str, int], Sequence[str], str],
+    as_of_date: Optional[str] = None,
+    data_dir: Optional[Union[str, Path]] = None,
+    available_equipment: Optional[Sequence[str]] = None,
+    config: Optional[SelectionConfig] = None,
+    save_session: bool = False,
+    request_id: Optional[str] = None,
+) -> Dict[str, Any]:
+    """
+    Application-facing single-user recommendation interface.
+
+    Receives an authenticated `user_id` and `selected_muscles`, loads only that
+    user's profile/history/recovery/recommendation-session data, never prompts on
+    stdin/stdout, and returns a strictly JSON-serializable Python dictionary.
+    """
+    resolved_date = as_of_date or pd.Timestamp.today().date().isoformat()
+    resolved_dir = Path(data_dir) if data_dir is not None else Path(__file__).resolve().parent
+
+    raw = select_workout(
+        user_id=user_id,
+        as_of_date=resolved_date,
+        selected_muscles=selected_muscles,
+        data_dir=resolved_dir,
+        available_equipment=available_equipment,
+        config=config,
+    )
+    sanitized = _build_json_payload(raw)
+    if save_session:
+        record, sess_path, _ = save_recommendation_session(
+            resolved_dir, sanitized, request_id=request_id
+        )
+        sanitized["session_id"] = record["session_id"]
+        sanitized["session_file"] = str(sess_path)
+        sanitized["status"] = record["status"]
+    return sanitized
 
 
 CONFIG_FILE = "gymcore_config.json"
@@ -1420,11 +1457,13 @@ def main() -> None:
         sys.exit(1)
     out_path = Path(args.data_dir) / args.output
     result["recommendations_df"].to_csv(out_path, index=False)
+    record, sess_path, _ = save_recommendation_session(args.data_dir, _build_json_payload(result))
     if args.verbose:
         print(result["report_text"])
     else:
         print(_format_normal_report(result))
     print(f"\nSaved {len(result['recommendations_df'])} row(s) to {out_path}")
+    print(f"Saved session {record['session_id']} to {sess_path}")
 
 
 if __name__ == "__main__":

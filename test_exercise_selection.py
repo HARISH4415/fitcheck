@@ -477,7 +477,8 @@ class TestSubdivisionRecommendationEngine(unittest.TestCase):
             self.assertIn("Estimated Duration:", p_norm.stdout)
             self.assertNotIn("SUBDIVISION WORKLOAD HISTORY & ALLOCATION TRACE", p_norm.stdout)
 
-            # 2. Verbose mode checks
+            # 2. Verbose mode checks (clear session history so both modes run from identical state)
+            shutil.rmtree(tdir / "gymcore_sessions", ignore_errors=True)
             p_verb = subprocess.run(
                 [sys.executable, script, "--user-id", "U001", "--as-of-date", AS_OF_DATE, "--muscles", "Chest:3", "Triceps:2", "--data-dir", str(tdir), "--output", "verb.csv", "--verbose"],
                 capture_output=True, text=True,

@@ -1,0 +1,94 @@
+exercise_id,category,equipment,exercise_name,primary_muscles,secondary_muscles,suggested_sets,suggested_reps_or_duration,source_notes,movement_type
+EX001,Chest,Barbell,Flat Barbell Bench Press,Pectoralis major,Anterior deltoids; Triceps,3,8-12,,Compound
+EX002,Chest,Barbell,Incline Barbell Bench Press,Upper pectoralis major,Anterior deltoids; Triceps,3,8-12,,Compound
+EX003,Chest,Barbell,Decline Barbell Bench Press,Pectoralis major (lower emphasis),Triceps; Anterior deltoids,3,8-12,,Compound
+EX004,Chest,Dumbbell,Flat Dumbbell Press,Pectoralis major,Anterior deltoids; Triceps,3,8-12,,Compound
+EX005,Chest,Dumbbell,Incline Dumbbell Press,Upper pectoralis major,Anterior deltoids; Triceps,3,8-12,,Compound
+EX006,Chest,Dumbbell,Flat Dumbbell Fly,Pectoralis major,Anterior deltoids,2-3,10-15,,Isolation
+EX007,Chest,Dumbbell,Incline Dumbbell Fly,Upper pectoralis major,Anterior deltoids,2-3,10-15,,Isolation
+EX008,Chest,Dumbbell,Dumbbell Pullover,Latissimus dorsi; Pectoralis major,Serratus anterior; Triceps long head,2,10-12,PDF describes lats and chest as shared contributors.,Compound
+EX009,Chest,Cable,High-to-Low Cable Fly,Pectoralis major (lower emphasis),Anterior deltoids,3,12-15,,Isolation
+EX010,Chest,Cable,Low-to-High Cable Fly,Upper pectoralis major,Anterior deltoids,3,12-15,,Isolation
+EX011,Chest,Cable,Mid Cable Fly,Pectoralis major,Anterior deltoids,3,12-15,,Isolation
+EX012,Chest,Cable,Standing Cable Chest Press,Pectoralis major,Anterior deltoids; Triceps; Core stabilizers,3,10-12,,Compound
+EX013,Back,Barbell,Bent-Over Barbell Row,Lats; Rhomboids; Middle trapezius,Rear deltoids; Biceps; Spinal erectors,3,8-12,,Compound
+EX014,Back,Barbell,Pendlay Row,Lats; Rhomboids; Middle trapezius,Rear deltoids; Biceps; Spinal erectors,2-3,6-10,,Compound
+EX015,Back,Barbell,Conventional Deadlift,Glutes; Hamstrings; Spinal erectors,Trapezius; Lats (stabilization); Forearms,2-3,5-8,"PDF notes deadlifts primarily train the posterior chain, not lats as prime movers.",Compound
+EX016,Back,Dumbbell,Single-Arm Dumbbell Row,Lats; Rhomboids,Biceps; Rear deltoids; Trapezius,3,10-12 per side,,Compound
+EX017,Back,Dumbbell,Chest-Supported Dumbbell Row,Rhomboids; Middle trapezius; Lats,Rear deltoids; Biceps,3,10-12,,Compound
+EX018,Back,Dumbbell,Dumbbell Reverse Fly,Rear deltoids; Middle trapezius,Rhomboids; Rotator cuff,2-3,12-15,,Isolation
+EX019,Back,Dumbbell,Dumbbell Shrugs,Upper trapezius,Levator scapulae; Forearms,2-3,10-15,,Isolation
+EX020,Back,Cable,Lat Pulldown,Latissimus dorsi,Biceps; Brachialis; Teres major; Rhomboids,3,8-12,,Compound
+EX021,Back,Cable,Seated Cable Row,Lats; Rhomboids; Middle trapezius,Biceps; Rear deltoids,3,10-12,,Compound
+EX022,Back,Cable,Straight-Arm Cable Pulldown,Latissimus dorsi,Teres major; Triceps long head,2-3,12-15,,Isolation
+EX023,Back,Cable,Cable Face Pull,Rear deltoids; Middle/lower trapezius,Rhomboids; Rotator cuff,2-3,12-15,,Compound
+EX024,Back,Cable,Single-Arm Cable Pulldown,Latissimus dorsi,Biceps; Teres major,2-3,10-12 per side,,Compound
+EX025,Legs,Barbell,Barbell Back Squat,Quadriceps; Gluteus maximus,Hamstrings; Adductors; Core,3,8-12,,Compound
+EX026,Legs,Barbell,Barbell Romanian Deadlift,Hamstrings; Gluteus maximus,Adductor magnus; Spinal erectors; Forearms,3,8-12,,Compound
+EX027,Legs,Barbell,Barbell Front Squat,Quadriceps,Gluteus maximus; Adductors; Core; Upper back,3,8-10,,Compound
+EX028,Legs,Barbell,Barbell Hip Thrust,Gluteus maximus,Hamstrings; Adductor magnus,3,10-12,,Compound
+EX029,Legs,Dumbbell,Dumbbell Walking Lunges,Quadriceps; Gluteus maximus,Hamstrings; Calves; Core,3,10-12 per leg,,Compound
+EX030,Legs,Dumbbell,Bulgarian Split Squat,Quadriceps; Gluteus maximus,Hamstrings; Adductors; Core,3,8-12 per leg,,Compound
+EX031,Legs,Dumbbell,Dumbbell Goblet Squat,Quadriceps; Gluteus maximus,Adductors; Core,3,10-15,,Compound
+EX032,Legs,Dumbbell,Dumbbell Standing Calf Raises,Gastrocnemius,Soleus,3,12-20,,Isolation
+EX033,Shoulders,Barbell,Barbell Overhead Shoulder Press,Anterior deltoids; Lateral deltoids,Triceps; Upper trapezius; Core stabilizers,3,8-12,,Compound
+EX034,Shoulders,Barbell,Barbell Upright Row,Lateral deltoids; Upper trapezius,Anterior deltoids; Biceps,2-3,10-12,,Compound
+EX035,Shoulders,Dumbbell,Dumbbell Shoulder Press,Anterior deltoids; Lateral deltoids,Triceps; Upper trapezius,3,8-12,,Compound
+EX036,Shoulders,Dumbbell,Dumbbell Lateral Raise,Lateral deltoids,Supraspinatus; Upper trapezius,3,12-15,,Isolation
+EX037,Shoulders,Dumbbell,Dumbbell Front Raise,Anterior deltoids,Upper pectoralis major; Lateral deltoids,2,10-15,PDF says front raises are optional because chest pressing already trains front delts.,Isolation
+EX038,Shoulders,Dumbbell,Bent-Over Dumbbell Reverse Fly,Posterior deltoids,Rhomboids; Middle trapezius,3,12-15,,Isolation
+EX039,Shoulders,Dumbbell,Arnold Press,Anterior deltoids; Lateral deltoids,Triceps; Upper trapezius,2-3,10-12,,Compound
+EX040,Shoulders,Cable,Single-Arm Cable Lateral Raise,Lateral deltoids,Supraspinatus; Upper trapezius,3,12-15 per arm,,Isolation
+EX041,Shoulders,Cable,Cable Front Raise,Anterior deltoids,Upper pectoralis major; Lateral deltoids,2,12-15,,Isolation
+EX042,Shoulders,Cable,Cable Rear Delt Fly,Posterior deltoids,Rhomboids; Middle trapezius,3,12-15,,Isolation
+EX043,Shoulders,Cable,Cable Upright Row,Lateral deltoids; Upper trapezius,Anterior deltoids; Biceps,2-3,10-12,,Compound
+EX044,Biceps,Barbell,Standing Barbell Curl,Biceps brachii,Brachialis; Brachioradialis; Forearms,3,8-12,,Isolation
+EX045,Biceps,Barbell,Reverse Barbell Curl,Brachioradialis; Brachialis,Biceps brachii; Forearm extensors,2-3,10-12,Also listed in forearms section; consolidated into one inventory entry.,Isolation
+EX046,Biceps,Dumbbell,Alternating Dumbbell Curl,Biceps brachii,Brachialis; Brachioradialis,3,10-12 per arm,,Isolation
+EX047,Biceps,Dumbbell,Incline Dumbbell Curl,Biceps brachii (long-head emphasis),Brachialis; Brachioradialis,3,10-12,,Isolation
+EX048,Biceps,Dumbbell,Hammer Curl,Brachialis; Brachioradialis,Biceps brachii,3,10-12,Also listed in forearms section; consolidated into one inventory entry.,Isolation
+EX049,Biceps,Dumbbell,Concentration Curl,Biceps brachii,Brachialis; Brachioradialis,2-3,10-12 per arm,,Isolation
+EX050,Biceps,Dumbbell,Dumbbell Preacher Curl,Biceps brachii,Brachialis,2-3,10-12,,Isolation
+EX051,Biceps,Cable,Cable Biceps Curl,Biceps brachii,Brachialis; Brachioradialis,3,10-15,,Isolation
+EX052,Biceps,Cable,Cable Rope Hammer Curl,Brachialis; Brachioradialis,Biceps brachii,3,10-12,,Isolation
+EX053,Biceps,Cable,Single-Arm Cable Curl,Biceps brachii,Brachialis; Brachioradialis,2-3,12-15 per arm,,Isolation
+EX054,Triceps,Barbell,Barbell Skull Crushers,Triceps brachii (all three heads),Anconeus,3,8-12,,Isolation
+EX055,Triceps,Barbell,Close-Grip Bench Press,Triceps brachii,Pectoralis major; Anterior deltoids,3,8-12,,Compound
+EX056,Triceps,Dumbbell,Overhead Dumbbell Triceps Extension,Triceps long head,Lateral and medial triceps heads; Anconeus,3,10-12,,Isolation
+EX057,Triceps,Dumbbell,Dumbbell Triceps Kickback,Triceps lateral and medial heads,Triceps long head,2-3,12-15,,Isolation
+EX058,Triceps,Dumbbell,Two-Hand Dumbbell Overhead Extension,Triceps long head,Lateral and medial triceps heads,3,10-12,,Isolation
+EX059,Triceps,Cable,Rope Triceps Pushdown,Triceps lateral and medial heads,Triceps long head; Anconeus,3,10-15,,Isolation
+EX060,Triceps,Cable,Straight-Bar Triceps Pushdown,Triceps brachii (all three heads),Anconeus,3,10-15,,Isolation
+EX061,Triceps,Cable,Overhead Cable Triceps Extension,Triceps long head,Lateral and medial triceps heads,3,10-15,,Isolation
+EX062,Triceps,Cable,Reverse-Grip Cable Pushdown,Triceps brachii,Anconeus; Forearm stabilizers,2-3,12-15,,Isolation
+EX063,Core,Cable,Cable Crunch,Rectus abdominis,Obliques,3,12-15,,Isolation
+EX064,Core,Bodyweight,Reverse Crunch,Rectus abdominis,Hip flexors,3,12-15,,Isolation
+EX065,Core,Weighted,Weighted Sit-Up,Rectus abdominis,Hip flexors,2-3,10-12,,Isolation
+EX066,Core,Bodyweight,Lying Leg Raise,Rectus abdominis,Hip flexors,3,10-15,,Isolation
+EX067,Core,Cable,Cable Woodchopper,Internal and external obliques,Rectus abdominis,3,12 per side,,Isolation
+EX068,Core,Dumbbell,Dumbbell Russian Twist,Obliques,Rectus abdominis,2-3,12-15 per side,,Isolation
+EX069,Core,Bodyweight,Side Plank,Obliques,Transverse abdominis; Gluteus medius,2-3,20-45 sec per side,,Isolation
+EX070,Core,Bodyweight,Forearm Plank,Transverse abdominis,Rectus abdominis; Obliques,3,30-60 sec,,Isolation
+EX071,Core,Bodyweight,Dead Bug,Transverse abdominis,Rectus abdominis; Hip flexors,3,10-12 per side,,Isolation
+EX072,Forearms,Dumbbell,Seated Dumbbell Wrist Curl,Wrist flexors,Finger flexors,2-3,12-15,,Isolation
+EX073,Forearms,Dumbbell,Reverse Wrist Curl,Wrist extensors,Brachioradialis,2-3,12-15,,Isolation
+EX074,Forearms,Barbell,Behind-the-Back Barbell Wrist Curl,Wrist flexors,Finger flexors,2-3,12-15,,Isolation
+EX075,Forearms,Dumbbell,Dumbbell Pronation and Supination,Forearm pronators and supinators,Wrist stabilizers,2,10-12 each direction,,Isolation
+EX076,Forearms,Dumbbell,Farmer's Carry,Grip muscles; Finger flexors,Wrist stabilizers; Trapezius; Core,2-3,30-45 sec,,Compound
+EX077,Forearms,Cable,Cable Wrist Curl,Wrist flexors,Finger flexors,2-3,12-15,,Isolation
+EX078,Forearms,Cable,Cable Reverse Wrist Curl,Wrist extensors,Brachioradialis,2-3,12-15,,Isolation
+EX079,Cardio,Treadmill,Treadmill Walking,Low-impact cardiovascular fitness,,,20-40 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX080,Cardio,Treadmill,Incline Treadmill Walking,Cardio; Glutes; Calves,,,15-30 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX081,Cardio,Treadmill,Treadmill Jogging,Cardiovascular endurance,,,15-25 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX082,Cardio,Stationary bike,Stationary Cycling,Cardio; Lower-body endurance,,,20-30 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX083,Cardio,Elliptical,Elliptical Trainer,Low-impact full-body cardio,,,15-30 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX084,Cardio,Bodyweight,Jumping Jacks,Cardiovascular conditioning,,,30-45 sec per round,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX085,Cardio,Bodyweight,High Knees,Cardiovascular conditioning,,,20-30 sec per round,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX086,Cardio,Bodyweight,Mountain Climbers,Cardio; Core; Shoulder endurance,,,20-30 sec per round,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX087,Cardio,Jump rope,Skipping Rope,Cardiovascular fitness; Coordination,,,1-3 min per round,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX088,Cardio,Bodyweight,Burpees,Full-body conditioning,,,20-30 sec per round,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX089,Cardio,Outdoor,Brisk Outdoor Walking,Low-impact cardiovascular fitness,,,30-45 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX090,Cardio,Outdoor,Outdoor Jogging,Cardiovascular endurance,,,15-30 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX091,Cardio,Outdoor bicycle,Outdoor Cycling,Cardio; Lower-body endurance,,,30-45 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX092,Cardio,Pool,Swimming,Low-impact full-body cardio,,,20-30 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
+EX093,Cardio,Stairs,Stair Climbing,Cardio; Legs; Glutes,,,10-20 min,Cardio entry from the PDF; not treated as a resistance-training exercise.,Compound
