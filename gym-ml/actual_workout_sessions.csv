@@ -1,0 +1,2 @@
+session_id,user_id,workout_date,start_time,end_time,status,duration_minutes,paused_at,paused_seconds,data_type
+ACT-S00001,U001,2026-12-13,2026-12-13T19:05:06,,PAUSED,,2026-12-13T19:07:14,0.0,ACTUAL
